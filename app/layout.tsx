@@ -1,8 +1,11 @@
 import React from "react"
 import type { Metadata, Viewport } from 'next'
-import { Inter, Playfair_Display, EB_Garamond } from 'next/font/google'
+import { Inter, Playfair_Display, EB_Garamond, Anton } from 'next/font/google'
 
 import './globals.css'
+import { withBasePath } from '@/lib/base-path'
+
+const anton = Anton({ weight: '400', subsets: ['latin', 'latin-ext'], variable: '--font-anton' })
 
 const inter = Inter({
   subsets: ['latin'],
@@ -20,13 +23,14 @@ const ebGaramond = EB_Garamond({
 })
 
 export const metadata: Metadata = {
-  title: 'Fiction Pact Studio | Authenticity, Innovation, Passion',
+  icons: { icon: withBasePath('/assets/studio-logo.png') },
+  title: 'Fiction Pact Studio | Independent Game Studio',
   description:
-    'An international game studio of industry veterans crafting immersive, grounded worlds with cutting-edge technology.',
+    'A small, self-funded indie studio making games for the things you’ve always wanted to do. Titles to be announced.',
 }
 
 export const viewport: Viewport = {
-  themeColor: '#050505',
+  themeColor: '#fff0d8',
 }
 
 export default function RootLayout({
@@ -35,7 +39,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${playfair.variable} ${ebGaramond.variable}`}>
+    <html lang="en" className={`${inter.variable} ${playfair.variable} ${ebGaramond.variable} ${anton.variable}`}>
       <body className="font-sans antialiased">{children}</body>
     </html>
   )

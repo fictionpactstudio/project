@@ -1,62 +1,69 @@
 "use client"
 
-import { useState } from "react"
-import { HeroSection } from "@/components/hero-section"
-import { EngineSection } from "@/components/engine-section"
-import { HookSection } from "@/components/hook-section"
-import { ManuscriptSection } from "@/components/manuscript-section"
-import { ManifestoSection } from "@/components/manifesto-section"
-import { VisionGrid } from "@/components/vision-grid"
-import { TechSection } from "@/components/tech-section"
-import { RoadmapSection } from "@/components/roadmap-section"
-import { JoinUsSection } from "@/components/join-us-section"
-import { SiteFooter } from "@/components/site-footer"
+import { useEffect, useState } from "react"
+import Image from "next/image"
+import { withBasePath } from "@/lib/base-path"
 import type { Language } from "@/lib/language"
+
+const copy = {
+  en: {
+    nav: ["Studio", "Games", "Contact"], headline: ["Suspension", "of disbelief"],
+    intro: "We’re a small, self-funded indie studio making games for the things you’ve always wanted to do.",
+    title: ["Small team.", "Independent spirit."], about: "We build around player motivations, experiment with ideas, and follow the fun.",
+    games: "Our games", announcement: "Titles to be announced.", contact: "Get in touch", skip: "Skip to content", top: "Back to top",
+    art: "A small sailing boat flies above a stormy sea as giant tentacles reach for it.",
+  },
+  fr: {
+    nav: ["Studio", "Jeux", "Contact"], headline: ["Suspension", "de l’incrédulité"],
+    intro: "Nous sommes un petit studio indépendant autofinancé. Nous créons des jeux pour vous faire vivre ce que vous avez toujours eu envie de faire.",
+    title: ["Petite équipe.", "Esprit indépendant."], about: "Nous partons des motivations des joueurs, expérimentons de nouvelles idées et suivons le plaisir de jouer.",
+    games: "Nos jeux", announcement: "Titres à annoncer.", contact: "Nous contacter", skip: "Aller au contenu", top: "Haut de page",
+    art: "Un petit voilier s’envole au-dessus d’une mer agitée tandis que des tentacules géants tentent de l’atteindre.",
+  },
+}
 
 export default function Page() {
   const [language, setLanguage] = useState<Language>("en")
-
+  const c = copy[language]
+  useEffect(() => { document.documentElement.lang = language }, [language])
+  const paper = { backgroundImage: `url("${withBasePath("/assets/studio-paper.webp")}")` }
   return (
-    <main className="grain-overlay relative min-h-screen">
-      <div className="fixed right-4 top-4 z-40 rounded-sm border border-primary/50 bg-background/90 p-1 backdrop-blur md:right-6 md:top-6">
-        <div className="flex items-center gap-1">
-          <button
-            type="button"
-            onClick={() => setLanguage("en")}
-            aria-pressed={language === "en"}
-            className={`rounded-sm px-3 py-1.5 font-sans text-[11px] font-semibold uppercase tracking-[0.16em] transition-colors ${
-              language === "en"
-                ? "bg-primary/20 text-primary"
-                : "text-muted-foreground hover:text-foreground"
-            }`}
-          >
-            EN
-          </button>
-          <button
-            type="button"
-            onClick={() => setLanguage("fr")}
-            aria-pressed={language === "fr"}
-            className={`rounded-sm px-3 py-1.5 font-sans text-[11px] font-semibold uppercase tracking-[0.16em] transition-colors ${
-              language === "fr"
-                ? "bg-primary/20 text-primary"
-                : "text-muted-foreground hover:text-foreground"
-            }`}
-          >
-            FR
-          </button>
-        </div>
+    <div className="pact-site" style={paper} lang={language}>
+      <a href="#main" className="pact-skip">{c.skip}</a>
+      <div className="pact-page">
+        <header className="pact-header">
+          <a href="#" className="pact-wordmark" aria-label="Fiction Pact Studio">FICTION PACT<span>STUDIO</span></a>
+          <nav aria-label={language === "en" ? "Main navigation" : "Navigation principale"}>
+            {["studio", "games", "contact"].map((id, i) => <a key={id} href={"#" + id}>{c.nav[i]}</a>)}
+          </nav>
+          <div className="pact-languages" aria-label="Language / Langue">
+            {(["en", "fr"] as const).map(l => <button key={l} type="button" aria-label={l === "en" ? "English" : "Français"} aria-pressed={language === l} onClick={() => setLanguage(l)}>{l.toUpperCase()}</button>)}
+          </div>
+        </header>
+        <main id="main">
+          <section className="pact-hero" aria-labelledby="hero-title">
+            <div className="pact-art">
+            <Image className="pact-sea" src={withBasePath("/assets/studio-sea.webp")} alt={c.art} width={1536} height={1024} priority sizes="(max-width: 700px) 100vw, 1440px" />
+            <Image className="pact-seal" src={withBasePath("/assets/studio-logo.png")} alt="Fiction Pact Studio" width={1024} height={1024} priority sizes="(max-width: 700px) 145px, 400px" />
+            </div>
+            <div className="pact-hero-copy">
+              <h1 id="hero-title"><span>{c.headline[0]}</span><span>{c.headline[1]}</span></h1>
+              <p>{c.intro}</p>
+            </div>
+          </section>
+          <section className="pact-studio" id="studio" aria-labelledby="studio-title">
+            <div><h2 id="studio-title">{c.title.map(line => <span key={line}>{line}</span>)}</h2><p>{c.about}</p></div>
+            <Image src={withBasePath("/assets/studio-branch.webp")} alt="" width={700} height={530} className="pact-branch" sizes="(max-width: 700px) 45vw, 500px" />
+          </section>
+          <section className="pact-games" id="games" aria-labelledby="games-title">
+            <h2 id="games-title">{c.games}</h2><p>{c.announcement}</p>
+          </section>
+        </main>
+        <footer className="pact-footer" id="contact" aria-label={c.contact}>
+          <a href="#" aria-label={c.top}>Fiction Pact Studio</a>
+          <div><a href="mailto:fictionpactstudio@gmail.com">fictionpactstudio@gmail.com</a><a href="https://www.linkedin.com/company/fiction-pact-studio/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://discord.gg/Y5e4Qpxf" target="_blank" rel="noreferrer">Discord</a></div>
+        </footer>
       </div>
-
-      <HeroSection language={language} />
-      <EngineSection language={language} />
-      <HookSection language={language} />
-      <ManuscriptSection language={language} />
-      <ManifestoSection language={language} />
-      <VisionGrid language={language} />
-      <TechSection language={language} />
-      <RoadmapSection language={language} />
-      <JoinUsSection language={language} />
-      <SiteFooter />
-    </main>
+    </div>
   )
 }

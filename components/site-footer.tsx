@@ -37,7 +37,7 @@ export function SiteFooter() {
             </svg>
           </a>
           <a
-            href="https://www.linkedin.com/company/109960944/admin/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3B7Gk4TBghSdmJ7jPN9AyXNw%3D%3D"
+            href="https://www.linkedin.com/company/fiction-pact-studio/"
             target="_blank"
             rel="noreferrer"
             className="text-muted-foreground transition-colors duration-300 hover:text-primary"

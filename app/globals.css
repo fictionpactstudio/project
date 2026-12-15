@@ -167,3 +167,69 @@
   color: #FFBF00;
   font-weight: 600;
 }
+
+
+/* Approved Suspension of Disbelief studio direction. */
+.pact-site { --pact-ink:#211d17; --pact-red:#ca381b; --pact-paper:#fff0d8; min-height:100vh; background-size:600px 600px; background-repeat:repeat; background-color:var(--pact-paper); color:var(--pact-ink); font-family:var(--font-inter),sans-serif; }
+.pact-site * { box-sizing:border-box; }
+.pact-page { max-width:1440px; margin:auto; overflow:hidden; }
+.pact-site a:focus-visible,.pact-site button:focus-visible { outline:3px solid var(--pact-red); outline-offset:5px; }
+.pact-site a:hover { color:var(--pact-red); }
+.pact-header { position:relative; z-index:2; margin:0 4.5%; padding:30px 0 25px; display:flex; align-items:center; gap:35px; border-bottom:1px solid var(--pact-ink); }
+.pact-wordmark { font-family:var(--font-anton),sans-serif; font-size:36px; line-height:1; }
+.pact-wordmark span { display:block; text-align:center; font-family:var(--font-inter),sans-serif; font-size:12px; font-weight:800; letter-spacing:.6em; margin-top:10px; }
+.pact-header nav { margin-left:auto; display:flex; gap:35px; font-size:16px; font-weight:600; }
+.pact-languages { border-left:1px solid; padding-left:25px; display:flex; gap:17px; }
+.pact-languages button { padding:8px 0; font-size:16px; }
+.pact-languages button[aria-pressed=true] { border-bottom:4px solid var(--pact-red); font-weight:800; }
+.pact-hero { position:relative; isolation:isolate; aspect-ratio:1.3; }
+.pact-art { position:absolute; bottom:0; left:0; width:100%; aspect-ratio:1.5; z-index:-1; }
+.pact-sea { display:block; width:100%; height:auto; mix-blend-mode:multiply; }
+.pact-hero-copy { position:relative; padding:5.3% 0 0 4.5%; width:60%; }
+.pact-hero h1 { margin:0; font-family:var(--font-anton),sans-serif; font-size:clamp(50px,11.7vw,168px); line-height:1.1; letter-spacing:-.018em; font-weight:400; text-transform:uppercase; }
+.pact-hero h1 span { display:block; white-space:nowrap; }
+.pact-hero h1 span:last-child { color:var(--pact-red); font-size:.9em; margin-top:7px; }
+.pact-hero-copy p { margin-top:35px; max-width:590px; width:83%; font-size:clamp(17px,2vw,27px); line-height:1.45; letter-spacing:-.025em; }
+.pact-seal { position:absolute; left:82.2%; top:26.5%; transform:translate(-50%,-50%); width:29%; height:auto; mix-blend-mode:multiply; }
+.pact-studio { position:relative; display:grid; grid-template-columns:1.5fr 1fr; gap:20px; padding:32px 4.5% 55px; align-items:center; scroll-margin-top:30px; }
+.pact-studio h2 { font-family:var(--font-anton),sans-serif; text-transform:uppercase; font-size:clamp(35px,6.4vw,92px); line-height:1.17; font-weight:400; letter-spacing:-.015em; }
+.pact-studio h2 span { display:block; }
+.pact-studio p { margin-top:25px; max-width:650px; font-size:clamp(17px,1.8vw,25px); line-height:1.5; letter-spacing:-.02em; }
+.pact-branch { width:120%; max-width:none; height:auto; margin-left:-5%; mix-blend-mode:multiply; }
+.pact-games { margin-top:10px; display:flex; gap:40px; align-items:center; background-color:var(--pact-red); padding:35px 5%; color:var(--pact-paper); }
+.pact-games h2 { font-family:var(--font-anton),sans-serif; font-weight:400; font-size:clamp(40px,6.3vw,90px); line-height:1.1; text-transform:uppercase; white-space:nowrap; padding-right:40px; border-right:1px solid; }
+.pact-games p { font-size:clamp(20px,2.8vw,40px); line-height:1.3; }
+.pact-footer { margin:60px 4.5% 0; padding:25px 0 35px; border-top:1px solid; display:flex; justify-content:space-between; gap:25px; font-size:17px; font-weight:500; }
+.pact-footer>div { display:flex; flex-wrap:wrap; gap:20px 40px; }
+.pact-skip { position:absolute; top:-100px; left:20px; z-index:10; background:var(--pact-paper); padding:12px; }
+.pact-skip:focus { top:10px; }
+.pact-site[lang=fr] .pact-hero h1 span:last-child { font-size:.75em; }
+@media(min-width:1440px) { .pact-hero-copy p { font-size:27px; } }
+@media(max-width:700px) {
+ .pact-header { flex-wrap:wrap; gap:18px; padding:22px 0 16px; margin:0 6%; }
+ .pact-wordmark { font-size:27px; }
+ .pact-wordmark span { font-size:9px; margin-top:7px; }
+ .pact-languages { margin-left:auto; padding-left:15px; gap:15px; }
+ .pact-languages button { font-size:14px; min-width:25px; }
+ .pact-header nav { order:3; width:100%; margin:0; justify-content:space-between; font-size:14px; }
+ .pact-hero { aspect-ratio:auto; min-height:710px; padding-top:30px; overflow:hidden; }
+ .pact-hero-copy { width:100%; padding:0 6%; z-index:2; }
+ .pact-hero h1 { font-size:clamp(43px,10.7vw,75px); }
+ .pact-hero-copy p { font-size:17px; max-width:360px; width:100%; margin-top:20px; }
+ .pact-art { width:880px; left:50%; transform:translateX(-50%); }
+ .pact-studio { padding:30px 6% 35px; grid-template-columns:1fr; overflow:hidden; }
+ .pact-studio h2 { font-size:40px; }
+ .pact-studio p { font-size:18px; margin-top:20px; }
+ .pact-branch { width:65%; margin:10px 0 -10px auto; }
+ .pact-games { flex-direction:column; gap:14px; align-items:flex-start; padding:28px 6%; }
+ .pact-games h2 { font-size:46px; border:0; padding:0; }
+ .pact-games p { font-size:22px; }
+ .pact-footer { flex-wrap:wrap; margin:30px 6% 0; padding:22px 0; font-size:14px; }
+ .pact-footer>div { gap:25px; }
+ .pact-site[lang=fr] .pact-hero { min-height:760px; }
+}
+@media(prefers-reduced-motion:no-preference) { html { scroll-behavior:smooth; } }
+
+@media(max-width:480px) {
+ .pact-art { width:650px; transform:translateX(calc(-50% - 120px)); }
+}
