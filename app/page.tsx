@@ -14,7 +14,7 @@ const copy = {
     art: "A small sailing boat flies above a stormy sea as giant tentacles reach for it.",
   },
   fr: {
-    nav: ["Studio", "Jeux", "Contact"], headline: ["Suspension", "de l’incrédulité"],
+    nav: ["Studio", "Jeux", "Contact"], headline: ["L’imaginaire", "prend vie"],
     intro: "Nous sommes un petit studio indépendant autofinancé. Nous créons des jeux pour vous faire vivre ce que vous avez toujours eu envie de faire.",
     title: ["Petite équipe.", "Esprit indépendant."], about: "Nous partons des motivations des joueurs, expérimentons de nouvelles idées et suivons le plaisir de jouer.",
     games: "Nos jeux", announcement: "Titres à annoncer.", contact: "Nous contacter", skip: "Aller au contenu", top: "Haut de page",
