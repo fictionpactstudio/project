@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   icons: { icon: withBasePath('/assets/studio-logo.png') },
   title: 'Fiction Pact Studio | Independent Game Studio',
   description:
-    'A small, self-funded indie studio making games for the things you’ve always wanted to do. Titles to be announced.',
+    'A small, self-funded indie studio. Discover Pirate Raft: Crew Survival, available in early access on itch.io.',
 }
 
 export const viewport: Viewport = {

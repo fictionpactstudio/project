@@ -6,7 +6,9 @@ Source concept: C:/Users/Sebastien/.codex/generated_images/01a20909-9931-7eb3-92
 
 Generated hero and botanical sources: exec-1b50a7f1-41fe-498e-a96b-6d16526752b8.png and exec-edd96a95-8256-43c6-a409-e9c32abe80f9.png in the same directory. WebP exports in public/assets/studio-*.webp. Original studio emblem remains public/assets/fplogo_black.png. Anton and Inter are loaded through next/font.
 
-Studio positioning: small, self-funded, experimental; games built around player motivations. Titles to be announced. No specific genre, platform, release date or old VR-project recruitment promises.
+Studio positioning: small, self-funded, experimental; games built around player motivations. French headline approved December 15, 2026: « L’imaginaire prend vie ». English remains “Suspension of disbelief”.
+
+Pirate Raft section: local review draft requested December 15, 2026. Existing approved cover, minimal bilingual description and four gameplay features, itch.io early-access destination, CrazyGames submitted status. Do not imply a CrazyGames release. Add future confirmed play destinations in `lib/games.ts`. Gameplay embedding is click-to-load through youtube-nocookie.com; User-confirmed gameplay video: https://youtu.be/4bFx81oKvfw, configured as `youtubeVideoId` in `lib/games.ts`. itch.io icon from Simple Icons, https://cdn.simpleicons.org/itchdotio. Cover derived from Raft's saved marketing layout export without composition changes. Section files and metadata are local only pending review.
 
 Live bilingual copy is in app/page.tsx. Appearance is in app/globals.css. Existing Next.js static export and GitHub Pages base-path handling remain. Local preview: port 4185. Publication requires the user's explicit approval after local review.
 

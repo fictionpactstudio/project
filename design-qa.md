@@ -1,5 +1,7 @@
 # Studio design QA
 
+December 15, 2026: French headline commit 7d4899a deployed successfully through GitHub Pages run 49677244469; verified new wording in deployed JavaScript. Pirate Raft section remains a separate local review draft. TypeScript, focused ESLint and static export passed. At 390px, game artwork and icon loaded, four feature items present, no horizontal overflow; French switch confirmed. User supplied video 4bFx81oKvfw; local Watch gameplay opens its YouTube privacy-enhanced player at 16:9. Existing game art reused, no new art generated.
+
 final result: passed
 
 Target: approved exec-b754d447-b23a-4e9d-93b9-5eeb78612702.png. Rendered local site http://localhost:4185/. Desktop source and implementation reviewed together in the same browser-tool output at 1003 x 1568 CSS pixels. Phone reviewed at 390 x 844, English and French.

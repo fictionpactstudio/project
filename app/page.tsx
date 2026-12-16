@@ -4,6 +4,7 @@ import { useEffect, useState } from "react"
 import Image from "next/image"
 import { withBasePath } from "@/lib/base-path"
 import type { Language } from "@/lib/language"
+import { PirateRaftSection } from "@/components/pirate-raft-section"
 
 const copy = {
   en: {
@@ -55,9 +56,7 @@ export default function Page() {
             <div><h2 id="studio-title">{c.title.map(line => <span key={line}>{line}</span>)}</h2><p>{c.about}</p></div>
             <Image src={withBasePath("/assets/studio-branch.webp")} alt="" width={700} height={530} className="pact-branch" sizes="(max-width: 700px) 45vw, 500px" />
           </section>
-          <section className="pact-games" id="games" aria-labelledby="games-title">
-            <h2 id="games-title">{c.games}</h2><p>{c.announcement}</p>
-          </section>
+          <PirateRaftSection language={language} />
         </main>
         <footer className="pact-footer" id="contact" aria-label={c.contact}>
           <a href="#" aria-label={c.top}>Fiction Pact Studio</a>
