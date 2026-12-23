@@ -12,4 +12,6 @@ Pirate Raft section: local review draft requested December 15, 2026. Existing ap
 
 Live bilingual copy is in app/page.tsx. Appearance is in app/globals.css. Existing Next.js static export and GitHub Pages base-path handling remain. Local preview: port 4185. Publication requires the user's explicit approval after local review.
 
+December 23 update requested: remove the CrazyGames submitted label in both languages. Footer links include the studio YouTube channel, TikTok, Twitch, Reddit, LinkedIn, Discord and email. Live metadata already uses the small, self-funded studio description and contains none of the authenticity, innovation or passion phrases.
+
 Logo alignment: hero illustration and transparent seal share the `.pact-art` container. Seal center is anchored at 82.2% / 26.5% of the native illustration, so viewport or language changes cannot move it independently. Crop/scale the artwork container as one unit.

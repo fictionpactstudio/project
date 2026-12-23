@@ -60,7 +60,15 @@ export default function Page() {
         </main>
         <footer className="pact-footer" id="contact" aria-label={c.contact}>
           <a href="#" aria-label={c.top}>Fiction Pact Studio</a>
-          <div><a href="mailto:fictionpactstudio@gmail.com">fictionpactstudio@gmail.com</a><a href="https://www.linkedin.com/company/fiction-pact-studio/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://discord.gg/Y5e4Qpxf" target="_blank" rel="noreferrer">Discord</a></div>
+          <div>
+            <a href="mailto:fictionpactstudio@gmail.com">fictionpactstudio@gmail.com</a>
+            <a href="https://www.youtube.com/channel/UC99g5pCksSm-FahoSBXueNg" target="_blank" rel="noreferrer">YouTube</a>
+            <a href="https://www.tiktok.com/@fictionpactstudio" target="_blank" rel="noreferrer">TikTok</a>
+            <a href="https://www.twitch.tv/fictionpactstudio" target="_blank" rel="noreferrer">Twitch</a>
+            <a href="https://www.reddit.com/user/fictionpactstudio/" target="_blank" rel="noreferrer">Reddit</a>
+            <a href="https://www.linkedin.com/company/fiction-pact-studio/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://discord.gg/Y5e4Qpxf" target="_blank" rel="noreferrer">Discord</a>
+          </div>
         </footer>
       </div>
     </div>
