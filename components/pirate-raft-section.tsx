@@ -48,7 +48,10 @@ export function PirateRaftSection({ language }: { language: Language }) {
         </div>
         <div className="pact-game-platforms">
           <div><strong>{c.play}</strong><span>{c.available}</span></div>
-          <div className="pact-game-links">{pirateRaft.destinations.map(destination => <a key={destination.id} href={destination.href} target="_blank" rel="noreferrer" aria-label={`${c.play} · ${destination.name}`}><Image src={withBasePath(destination.icon)} width={30} height={30} alt="" /><span>{destination.name}</span><span aria-hidden="true">↗</span></a>)}</div>
+          <div className="pact-game-links">{pirateRaft.destinations.map(destination => {
+            const name = destination.id === "web" && language === "fr" ? "Jouer et installer" : destination.name
+            return <a key={destination.id} href={destination.href} target="_blank" rel="noreferrer" aria-label={`${c.play} · ${name}`}><Image src={withBasePath(destination.icon)} width={30} height={30} alt="" /><span>{name}</span><span aria-hidden="true">↗</span></a>
+          })}</div>
         </div>
       </article>
     </section>

@@ -15,3 +15,6 @@ Live bilingual copy is in app/page.tsx. Appearance is in app/globals.css. Existi
 December 23 update requested: remove the CrazyGames submitted label in both languages. Footer links include the studio YouTube channel, TikTok, Twitch, Reddit, LinkedIn, Discord and email. Live metadata already uses the small, self-funded studio description and contains none of the authenticity, innovation or passion phrases.
 
 Logo alignment: hero illustration and transparent seal share the `.pact-art` container. Seal center is anchored at 82.2% / 26.5% of the native illustration, so viewport or language changes cannot move it independently. Crop/scale the artwork container as one unit.
+
+
+December 27, 2026: user requested a playable, installable version on the studio site. The game section now links to `/play/pirate-raft/` through the configured Pages base path (Play & install / Jouer et installer). Public files are generated from Raft’s approved frozen 0.3.2 package, with a scoped PWA wrapper, existing cover icons and offline cache. Source, release provenance and verification scripts remain in the private Raft checkout. Portal saves are separate. No new artwork or branding composition.
