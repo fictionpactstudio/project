@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Pirate Raft: Crew Survival",
   "short_name": "Pirate Raft",
-  "start_url": "./",
+  "start_url": "./launch.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#462617",

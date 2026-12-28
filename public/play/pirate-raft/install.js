@@ -18,14 +18,4 @@ button.addEventListener('click',async()=>{
   help.showModal();
 });
 // Installation and caching continue quietly, without persistent game chrome.
-if('serviceWorker' in navigator){
-  const controlled=Boolean(navigator.serviceWorker.controller);let refreshing=false;
-  navigator.serviceWorker.addEventListener('message',event=>{if(event.data?.type==='CAN_UPDATE')event.ports[0]?.postMessage({safe:!playing});});
-  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!playing&&(controlled||refreshing))location.reload();});
-  navigator.serviceWorker.register('./sw.js',{scope:'./',updateViaCache:'none'}).then(registration=>{
-    const apply=()=>{if(registration.waiting&&navigator.serviceWorker.controller&&!playing){refreshing=true;registration.waiting.postMessage({type:'ACTIVATE_UPDATE'});}};
-    registration.addEventListener('updatefound',()=>{const worker=registration.installing;worker?.addEventListener('statechange',()=>{if(worker.state==='installed')apply();});});
-    window.addEventListener('focus',apply);document.addEventListener('visibilitychange',()=>{if(!document.hidden)apply();});
-    apply();registration.update().catch(()=>{});
-  }).catch(()=>{});
-}
+if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js',{scope:'./',updateViaCache:'none'}).then(registration=>registration.update().catch(()=>{})).catch(()=>{});
