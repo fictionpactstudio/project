@@ -3,8 +3,8 @@
   "releaseZipSha256": "7e73c06482eecf7ef4728452f510bf5061626a25b99159b243433871d4598fba",
   "entrySha256": "1491eab91be7c1d6343ea9d59ed97b41f4b2e69855a3e2cf6423a5f764b1686a",
   "seasonalAccess": "config-ten-taps",
-  "pwaSha256": "0864ad029c227a070627fd9499fb26731069de1391af53b781ce6b3eb70ac28c",
-  "cache": "pirate-raft-pwa-0864ad029c227a070627",
-  "files": 488,
-  "generatedAt": "2026-12-28T14:03:38.861Z"
+  "pwaSha256": "8e9b8305b6fa8c245157107bd32743e78c16a10689a09ee07a0d937a4e7df9be",
+  "cache": "pirate-raft-pwa-8e9b8305b6fa8c245157",
+  "files": 490,
+  "generatedAt": "2026-12-28T14:48:04.327Z"
 }
