@@ -1,12 +1,12 @@
 {
-  "version": "0.3.44",
-  "releaseZipSha256": "7e73c06482eecf7ef4728452f510bf5061626a25b99159b243433871d4598fba",
-  "entryFile": "game/index-1491eab91be7.html",
-  "entrySha256": "1491eab91be7c1d6343ea9d59ed97b41f4b2e69855a3e2cf6423a5f764b1686a",
+  "version": "0.3.53",
+  "releaseZipSha256": "3fdb8cf3421f39dcd08680f0b75132be1f7e10b0d1c83928be1c55936e1dde23",
+  "entryFile": "game/index-edbec9199b61.html",
+  "entrySha256": "edbec9199b616ced530f953690c2007cfa44ad034004735d4631953d541bc7ad",
   "launch": "./launch.html",
   "seasonalAccess": "config-ten-taps",
-  "pwaSha256": "979b0e48fb65d4e23672c124246aa0ce0bc8142ac4e47b2f9290c88ce9a9b8bb",
-  "cache": "pirate-raft-pwa-979b0e48fb65d4e23672",
+  "pwaSha256": "9a71bc7a0ee3f43f45808a343c13189e2f4dc7c12730872bf57af32558cb4c6d",
+  "cache": "pirate-raft-pwa-9a71bc7a0ee3f43f4580",
   "files": 494,
-  "generatedAt": "2026-12-28T15:44:21.356Z"
+  "generatedAt": "2026-12-28T17:08:29.733Z"
 }
