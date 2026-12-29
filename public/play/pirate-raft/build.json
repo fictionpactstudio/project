@@ -1,12 +1,12 @@
 {
-  "version": "0.3.74",
-  "releaseZipSha256": "8f623d79ef8a9029d9990213e7dd4222e01aac1d76531f5b5a6f7792daa98298",
-  "entryFile": "game/index-dcf45cbe82b6.html",
-  "entrySha256": "dcf45cbe82b69f7ae7600bfa6e8c257e1e11c7e8aa89cf5565fb9dc3dd6db91f",
+  "version": "0.3.76",
+  "releaseZipSha256": "9d4cc60a1090d445fb076a6758a7ee76342c5d8d8e88e6aa39478972411c0e89",
+  "entryFile": "game/index-7d949fcbc138.html",
+  "entrySha256": "7d949fcbc1387cc5a2f114caf9fb3fbe48e8752c02a1c2d65d0f47b773fd5d8d",
   "launch": "./launch.html",
   "seasonalAccess": "config-ten-taps",
-  "pwaSha256": "cac25cc23a6f71ea0ba0692ea84ec0bedd0041395a871f5ced1592fbadd5c152",
-  "cache": "pirate-raft-pwa-cac25cc23a6f71ea0ba0",
+  "pwaSha256": "e5dbf81ff44563674297343bf92c4f2be4d4d55a1f61e7134933247cd503863f",
+  "cache": "pirate-raft-pwa-e5dbf81ff44563674297",
   "files": 523,
-  "generatedAt": "2026-12-29T15:31:07.224Z"
+  "generatedAt": "2026-12-29T20:59:31.265Z"
 }
